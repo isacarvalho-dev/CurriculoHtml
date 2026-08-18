@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head> 
+    <link rel="stylesheet" href="style.css">
+    <title>Isabelle Carvalho | Desenvolvedora Web</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body>
+    <header id="header"> <!-- Adicionei o id "header" para facilitar a navegação de volta ao início -->
+        <div class="container"> <!-- o header pode ocupar toda a largura da tela enquanto o conteúdo fica alinhado -->
+        <!--<img src="logo.png" alt="Logo" width="100">-->
+        <nav class="navbar">
+            <ul class="menu"> <!-- Adicionei links de navegação para as seções -->
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#educacao">Educação</a></li>
+            </ul>
+        </nav>
+        </div>
+    </header>
+
+    <main>   
+        <div class="container"> <!-- classe "container" para centralizar o conteúdo -->  
+       
+        <section id="perfil">
+            <img class="perfil-foto" src="foto.jpg" alt="Foto de perfil de Isabelle" width="200">
+
+            <h1>Isabelle Carvalho</h1>
+            <p class="perfil-cargo">Desenvolvedora Web | Rio de Janeiro</p>
+             
+            <ul class="contatos">
+                <!--INSERIR PORTIFOLIO PRONTO <li><a href="portifolio.html" target="_blank">Link do Portfólio</a></li>-->  
+                <li><a href="https://wa.me/5521992111358" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                <li><a href="https://www.linkedin.com/in/isacarvalho-dev/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://github.com/isacarvalho-dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            </ul>
+        </section>
+
+        <section id="sobre">
+             <h2>Sobre Mim</h2>
+             <p>
+                "Estou em transição de carreira da área da saúde para 
+                a tecnologia, desenvolvendo projetos em HTML, CSS e 
+                JavaScript enquanto amplio meus conhecimentos em 
+                desenvolvimento web. Busco minha primeira oportunidade 
+                para aplicar na prática os conhecimentos adquiridos e 
+                continuar evoluindo como desenvolvedora."
+             </p>
+        </section>
+                     
+        <section id="projetos">
+            <h2>Projetos</h2>
+            <div class="projeto">
+                <h3><a href="portifolio.html" target="_blank">Portfólio Pessoal</a></h3>
+                 <p>
+                    Desenvolvi um portfólio pessoal responsivo utilizando 
+                    HTML, CSS e JavaScript, destacando meus projetos e 
+                    habilidades
+                 </p>
+                
+                <h3><a href="projeto2.html" target="_blank">Landing Page</a></h3>
+                 <p>
+                    Desenvolvi uma landing page para uma empresa fictícia, 
+                    focada em converter visitantes em leads.
+                 </p>
+                
+                <h3><a href="projeto3.html" target="_blank">Clone Spotify</a></h3>
+                 <p>
+                    Criei um clone do Spotify utilizando React, demonstrando
+                    habilidades em desenvolvimento front-end e consumo de APIs.
+                 </p>
+            </div>
+        </section>  
+
+        <section id="educacao">
+            <h2>Educação</h2>
+             <p>
+                Análise e Desenvolvimento de Sistemas - Universidade Estácio de Sá
+             </p>
+
+             <p>
+             Previsão de conclusão: 2027
+             </p>
+
+             <p>
+                Formação HTML, CSS, JS e Git (DIO)
+             </p>
+        </section>
+
+        <section class="download">
+             <button class="botao" href='curriculo.pdf' target="_blank" download>
+                Currículo
+             </button>    
+             
+             <button class="botao" href='carta-apresentacao.pdf' target="_blank" download>
+                Carta de Apresentação
+             </button>    
+        </section>
+        
+        </div>
+    </main>
+
+    <footer class="footer">
+        <button class="botao" href="#header">
+            Voltar ao início
+        </button>
+
+        <p>&copy; 2026 Isabelle Carvalho. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
